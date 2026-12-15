@@ -1,0 +1,1 @@
+Portafolio Tecnología V1 — Base V25. Publicar en repositorio independiente. CV técnico pendiente; se incluye perfil provisional. Casos técnicos descriptivos, evidencias pendientes. Los archivos de marketing originales se conservan como material complementario no enlazado desde inicio.

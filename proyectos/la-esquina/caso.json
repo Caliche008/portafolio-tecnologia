@@ -1,0 +1,47 @@
+{
+  "titulo": "LA ESQUINA",
+  "categoria": "Emprendimiento propio · En construcción",
+  "secciones": {
+    "Contexto y desafío": "Desarrollar una marca de estudio creativo y tecnológico unipersonal para comercios y emprendimientos del Oriente Antioqueño.",
+    "Participación": "Definición de propósito, posicionamiento, identidad visual y oferta de marketing digital asistido por IA, diseño y desarrollo web.",
+    "Estrategia y proceso": "El concepto «Del barrio al código» conecta cercanía local y tecnología. El documento maestro distingue decisiones, propuestas, hipótesis y pendientes.",
+    "Entregables": "Documento maestro de marca, plan de negocios, calendario editorial, carrusel y propuestas de anuncios.",
+    "Resultados y alcance": "Estrategia y piezas desarrolladas; lanzamiento, clientes y resultados comerciales no acreditados."
+  },
+  "imagenes": [
+    {
+      "archivo": "imagenes/01.webp",
+      "original": "la esquina.jpg"
+    },
+    {
+      "archivo": "imagenes/02.webp",
+      "original": "la esquina2.jpg"
+    },
+    {
+      "archivo": "imagenes/03.webp",
+      "original": "marca la esquina/1.png"
+    },
+    {
+      "archivo": "imagenes/04.webp",
+      "original": "marca la esquina/2.png"
+    },
+    {
+      "archivo": "imagenes/05.webp",
+      "original": "marca la esquina/3.png"
+    },
+    {
+      "archivo": "imagenes/06.webp",
+      "original": "marca la esquina/4.png"
+    },
+    {
+      "archivo": "imagenes/07.webp",
+      "original": "marca la esquina/5.png"
+    },
+    {
+      "archivo": "imagenes/08.webp",
+      "original": "marca la esquina/reel_portada.png"
+    }
+  ],
+  "fuente": "Documento maestro de marca v2, diciembre 2026.",
+  "estado": "Revisión antes de publicación"
+}

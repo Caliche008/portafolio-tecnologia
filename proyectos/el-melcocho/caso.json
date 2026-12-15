@@ -1,0 +1,39 @@
+{
+  "titulo": "Delicias Artesanales El Melcocho",
+  "categoria": "Proyecto real · Identidad visual",
+  "secciones": {
+    "Contexto y desafío": "Crear una identidad gráfica para un emprendimiento artesanal carmelitano.",
+    "Participación": "Diseño de logotipo y aplicaciones de marca; cuestionario inicial sobre producto, historia, mensaje y preferencias cromáticas.",
+    "Estrategia y proceso": "Exploración gráfica de la identidad y presentación de variantes y aplicaciones.",
+    "Entregables": "Identidad visual, propuestas gráficas y mockups de aplicación.",
+    "Resultados y alcance": "Existe un manual visual firmado por Carlos Ortiz. No se atribuyen ventas ni crecimiento al diseño."
+  },
+  "imagenes": [
+    {
+      "archivo": "imagenes/01.webp",
+      "original": "logos emprendimiento/marca de dulce/dulce_Mesa de trabajo 1 copia 2.jpg"
+    },
+    {
+      "archivo": "imagenes/02.webp",
+      "original": "logos emprendimiento/marca de dulce/dulce_Mesa de trabajo 1 copia 3.jpg"
+    },
+    {
+      "archivo": "imagenes/03.webp",
+      "original": "logos emprendimiento/marca de dulce/dulce_Mesa de trabajo 1 copia 5.jpg"
+    },
+    {
+      "archivo": "imagenes/04.webp",
+      "original": "logos emprendimiento/marca de dulce/dulce_Mesa de trabajo 1 copia 6.jpg"
+    },
+    {
+      "archivo": "imagenes/05.webp",
+      "original": "logos emprendimiento/marca de dulce/mock 1.jpg"
+    },
+    {
+      "archivo": "imagenes/06.webp",
+      "original": "logos emprendimiento/marca de dulce/mock 2.jpg"
+    }
+  ],
+  "fuente": "MARCA EL MELCOCHO.pdf; preguntas.docx.",
+  "estado": "Revisión antes de publicación"
+}
