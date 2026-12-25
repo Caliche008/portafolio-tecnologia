@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{if(location.hash==='#perfil'){document.querySelector('[data-open=perfil]')?.click()}});
